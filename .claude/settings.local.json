@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(xargs grep:*)",
+      "Bash(python psse/electrical_simulations/dynamic/violations_analyzer.py)",
+      "Bash(python -c ' *)"
+    ]
+  }
+}

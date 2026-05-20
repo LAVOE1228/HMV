@@ -1,0 +1,68 @@
+{
+    "contingencies_for_analysis": [
+        {
+            Line.from_: 6002,
+            Line.to: 6036,
+            Line.id_: "7",
+            DynamicalSet.dyn_element: DynamicalSet.lines,
+        },
+        {
+            Tr2.from_: 6053,
+            Tr2.to: 6054,
+            Tr2.id_: "T1",
+            DynamicalSet.dyn_element: DynamicalSet.transformers_bi,
+        },
+        {
+            Tr3.from_: 6520,
+            Tr3.to: 6521,
+            Tr3.last: 6522,
+            Tr3.name: "TRAFO 2",
+            Tr3.id_: "T2",
+            DynamicalSet.dyn_element: DynamicalSet.transformers_tri,
+        },
+        {
+            Line.from_: 6002,
+            Line.to: 6027,
+            Line.id_: "22",
+            DynamicalSet.dyn_element: DynamicalSet.lines,
+        },
+        {
+            Tr3.from_: 6001,
+            Tr3.to: 6002,
+            Tr3.last: 6084,
+            Tr3.name: "TRAFO3",
+            Tr3.id_: "T3",
+            DynamicalSet.dyn_element: DynamicalSet.transformers_tri,
+        },
+        {
+            Gen.bus: 6206,
+            Gen.id_: "G2",
+            DynamicalSet.dyn_element: DynamicalSet.generators,
+        },
+    ],
+    "dynamic_plot_arguments": [
+        {
+            Bus.number: 6002,
+            DynamicalSet.dyn_element: DynamicalSet.buses,
+        },
+        {
+            Gen.bus: 6206,
+            Gen.id_: "G2",
+            DynamicalSet.dyn_element: DynamicalSet.generators,
+        },
+        {
+            Tr2.from_: 6053,
+            Tr2.to: 6054,
+            Tr2.id_: "T1",
+            DynamicalSet.dyn_element: DynamicalSet.transformers_bi,
+        },
+        {
+            Tr3.from_: 1109,
+            Tr3.to: 1154,
+            Tr3.last: 1513,
+            Tr3.name: "GSU26-B3",
+            Tr3.id_: 1,
+            DynamicalSet.dyn_element: DynamicalSet.transformers_tri,
+        },
+    ],
+}
